@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Personal Site
+
+A modern, elegant personal portfolio website showcasing AI projects and capabilities. Built with Next.js 14, TypeScript, and Tailwind CSS.
+
+## Features
+
+- 🎨 Beautiful, warm design with editorial typography
+- 🤖 AI-powered chat interface (Claude API integration)
+- 📱 Fully responsive layout
+- 🚀 Optimized for Vercel deployment
+- ⚡ Fast page loads with Next.js App Router
+- 🎯 Project showcase gallery
+- 📝 About page with skills and contact info
+
+## Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **AI**: Claude API (Anthropic)
+- **Deployment**: Vercel
 
 ## Getting Started
 
-First, run the development server:
+### Installation
+
+```bash
+npm install
+```
+
+### Environment Setup (Optional)
+
+To enable the AI chat feature, create a `.env.local` file:
+
+```bash
+cp .env.local.example .env.local
+```
+
+Then add your Anthropic API key:
+
+```
+ANTHROPIC_API_KEY=sk-ant-xxx
+```
+
+Get your API key from [Anthropic Console](https://console.anthropic.com/).
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+├── page.tsx              # Home page
+├── projects/page.tsx     # Projects showcase
+├── chat/page.tsx         # AI chat interface
+├── about/page.tsx        # About & contact
+├── components/           # Reusable components
+│   └── Navigation.tsx
+├── api/
+│   └── chat/route.ts     # Chat API endpoint
+└── globals.css           # Global styles
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Customization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Personal Information
 
-## Deploy on Vercel
+Update the following files with your information:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `app/about/page.tsx` - Your bio, skills, and contact links
+- `app/projects/page.tsx` - Your project portfolio
+- `app/page.tsx` - Hero section content
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Styling
+
+The site uses a warm, earthy color palette defined in `app/globals.css`:
+
+- Cream background: `#F7F4EF`
+- Terracotta accent: `#C4612F`
+- Typography: Fraunces (serif) + Inter (sans-serif)
+
+## Deploy to Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/ai-personal-site)
+
+1. Push your code to GitHub
+2. Import your repository in Vercel
+3. Add `ANTHROPIC_API_KEY` in Environment Variables (optional)
+4. Deploy!
+
+## License
+
+MIT
+
